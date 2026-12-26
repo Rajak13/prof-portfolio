@@ -66,7 +66,7 @@ export const PORTFOLIO_CONFIG = {
   email: 'abdul.razzaq.01013@gmail.com',
   phone: '+977 9827310498',
   location: 'Dharan, Nepal',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Abdul-Razzaq-Ansari-CV.pdf',
   avatarUrl: '/images/avatar.png',
   ctaLabel: "Let's Collab",
   pillLabel: 'Hey, take the resume with you',
