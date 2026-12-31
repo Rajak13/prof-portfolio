@@ -1,0 +1,26 @@
+[
+  {
+    "id": "realtime-elevare",
+    "title": "Splitting Elevare into Next.js, Express, and FastAPI",
+    "date": "2026",
+    "readTime": "1 min read",
+    "summary": "Why separating WebSocket study rooms from Python AI summarization kept latency low and deployments clean.",
+    "markdown": "When Elevare grew from a note-taking app into live study groups with whiteboards and AI summaries, keeping everything in a single process started slowing down real-time events.\n\n## Separating real-time from AI workloads\n\nMoving `Socket.io` rooms and auth into an **Express** service while isolating AI summarization in **FastAPI** meant long-running LLM calls never blocked chat messages or whiteboard sync.\n\n> Real users find the edge cases that local testing hides.\n\nTesting with 30+ real users surfaced edge cases around reconnects and stale room state that local testing completely missed:\n\n- Rejoining active rooms after brief mobile drops\n- Debouncing whiteboard strokes before persisting snapshots\n- Keeping PostgreSQL migrations idempotent across environments"
+  },
+  {
+    "id": "multitenant-basai",
+    "title": "Designing Multi-Tenant Booking Flows in Basai",
+    "date": "2026",
+    "readTime": "1 min read",
+    "summary": "Notes on modeling Nepal hospitality taxes, room inventory, and live hotelier onboarding previews.",
+    "markdown": "Heritage properties in Nepal handle pricing with **13% VAT**, **10% service charge**, and local payment rails like eSewa and Khalti.\n\n## Live onboarding feedback\n\nBuilding a live reactive preview pane inside the onboarding wizard let hoteliers see their property storefront update as they configured rooms and taxes, cutting onboarding friction significantly.\n\n- Multi-tenant data isolation in Django REST Framework\n- Direct booking calendar without third-party OTA fees\n- Mobile-first room gallery and sanctuary filtering"
+  },
+  {
+    "id": "wabu-internship",
+    "title": "12 Features in Production at Wabu Tech",
+    "date": "2025",
+    "readTime": "1 min read",
+    "summary": "What shipping real React code inside a team Git workflow taught me about component boundaries.",
+    "markdown": "My internship at **Wabu Tech** was the shift from solo side projects to shared codebases with pull requests, code reviews, and strict deadlines.\n\n## What actually mattered\n\nExtracting reusable form and calendar primitives early saved hours across later tickets and made code reviews much faster.\n\n- Feature-branch Git workflow with PR reviews\n- Multi-generation family tree views in React & Next.js\n- Clarifying requirements early before writing UI"
+  }
+]

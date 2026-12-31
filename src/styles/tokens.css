@@ -1,101 +1,65 @@
 @font-face {
-  font-family: 'Roxborough CF';
-  src: url('/fonts/roxborough-cf-regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Roxborough CF';
+    src: url('/fonts/roxborough-cf-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-  font-family: 'Architype Stedelijk';
-  src: url('/fonts/Architype Stedelijk W00.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Architype Stedelijk';
+    src: url('/fonts/Architype Stedelijk W00.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
-  font-family: 'Nohemi';
-  src: url('/fonts/nohemi-regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Psuedo Saudi';
-  src: url('/fonts/psaudi-fixed.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Nohemi';
+    src: url('/fonts/nohemi-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 :root {
-  /* Responsive unit: fits all 5 fanned cards cleanly from iPad (768px) to desktop (1728px) */
-  --u: clamp(0.48px, calc(100vw / 1600), 1.04px);
+    --font-display: 'Roxborough CF', Georgia, serif;
+    --font-serif: 'Roxborough CF', Georgia, serif;
+    --font-brand: 'Architype Stedelijk', 'Nohemi', sans-serif;
+    --font-body: 'Nohemi', system-ui, -apple-system, sans-serif;
 
-  /* Local Fonts */
-  --font-display: 'Roxborough CF', Georgia, serif;
-  --font-saudi: 'Psuedo Saudi', 'Roxborough CF', serif;
-  --font-brand: 'Architype Stedelijk', 'Nohemi', sans-serif;
-  --font-body: 'Nohemi', system-ui, sans-serif;
-
-  /* Clean White Ground with #E35336 Terracotta Dither Frame */
-  --c-bg: #ffffff;
-  --c-surface: #141110;
-  --c-elevated: #1e1917;
-  --c-ink: #141110;
-  --c-ink-muted: rgba(20, 17, 16, 0.72);
-  --c-ink-on-dark: #fff9f5;
-  --c-ink-on-dark-muted: rgba(255, 249, 245, 0.72);
-  --c-border: rgba(20, 17, 16, 0.14);
-  --c-border-dark: rgba(255, 249, 245, 0.14);
-  --c-accent: #e35336;
-
-  /* 5 Card Surfaces (high-contrast on white + harmonized with #E35336) */
-  --c-card-01: #4f7df3;
-  --c-card-01-ink: #ffffff;
-  --c-card-02: #0f766e;
-  --c-card-02-ink: #fff9f5;
-  --c-card-03: #9b63e6;
-  --c-card-03-ink: #ffffff;
-  --c-card-04: #65db6c;
-  --c-card-04-ink: #141110;
-  --c-card-05: #ecc145;
-  --c-card-05-ink: #141110;
-
-  /* Card Geometry (from reference at 1728px) */
-  --card-w: calc(280 * var(--u));
-  --card-h: calc(355 * var(--u));
-  --card-radius: calc(24 * var(--u));
-
-  /* Enter Screen Timings */
-  --pl-bg: #141110;
-  --pl-fg: #fff9f5;
-  --pl-curtain: 700ms;
+    --c-bg: #f6f6f7;
+    --c-surface: #ffffff;
+    --c-ink: #111113;
+    --c-ink-muted: #8a8a92;
+    --c-ink-soft: #5c5c64;
+    --c-border: rgba(17, 17, 19, 0.1);
+    --c-blue: #4da1ff;
+    --c-finder-active: #0a84ff;
+    --c-terracotta: #e35336;
 }
 
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html,
 body {
-  margin: 0;
-  padding: 0;
-  background: var(--c-bg);
-  color: var(--c-ink);
-  font-family: var(--font-body);
-  text-wrap: pretty;
-  -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    text-wrap: pretty;
 }
 
 h1,
 h2,
 h3,
 h4 {
-  font-family: var(--font-display);
-  text-wrap: balance;
+    font-family: var(--font-display);
+    text-wrap: balance;
 }
