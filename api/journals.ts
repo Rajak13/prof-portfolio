@@ -8,7 +8,7 @@ interface JournalEntry {
 }
 
 const DEFAULT_REPO = 'Rajak13/prof-portfolio';
-const FILE_PATH = 'portfolio/public/journals.json';
+const FILE_PATH = 'public/journals.json';
 
 async function fetchFromGitHub(repo: string, token?: string) {
   const headers: Record<string, string> = {
